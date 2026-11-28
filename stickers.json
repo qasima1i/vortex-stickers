@@ -1,0 +1,322 @@
+[
+  {
+    "name": "Chancla Cat",
+    "webp": "stickers/sticker_001.webp",
+    "ogg": "stickers/sound_001.ogg",
+    "thumb": "thumbs/sticker_001.jpg",
+    "animated": true,
+    "seconds": 5
+  },
+  {
+    "name": "Cat with gun",
+    "webp": "stickers/sticker_002.webp",
+    "ogg": "stickers/sound_002.ogg",
+    "thumb": "thumbs/sticker_002.jpg",
+    "animated": true,
+    "seconds": 6
+  },
+  {
+    "name": "Gato explosion",
+    "webp": "stickers/sticker_003.webp",
+    "ogg": "stickers/sound_003.ogg",
+    "thumb": "thumbs/sticker_003.jpg",
+    "animated": true,
+    "seconds": 3
+  },
+  {
+    "name": "deded",
+    "webp": "stickers/sticker_004.webp",
+    "ogg": "stickers/sound_004.ogg",
+    "thumb": "thumbs/sticker_004.jpg",
+    "animated": true,
+    "seconds": 7
+  },
+  {
+    "name": "keyboard cat",
+    "webp": "stickers/sticker_005.webp",
+    "ogg": "stickers/sound_005.ogg",
+    "thumb": "thumbs/sticker_005.jpg",
+    "animated": true,
+    "seconds": 7
+  },
+  {
+    "name": "Riyush",
+    "webp": "stickers/sticker_006.webp",
+    "ogg": "stickers/sound_006.ogg",
+    "thumb": "thumbs/sticker_006.jpg",
+    "animated": true,
+    "seconds": 10
+  },
+  {
+    "name": "Xd",
+    "webp": "stickers/sticker_007.webp",
+    "ogg": "stickers/sound_007.ogg",
+    "thumb": "thumbs/sticker_007.jpg",
+    "animated": true,
+    "seconds": 5
+  },
+  {
+    "name": "Lamo",
+    "webp": "stickers/sticker_008.webp",
+    "ogg": "stickers/sound_008.ogg",
+    "thumb": "thumbs/sticker_008.jpg",
+    "animated": true,
+    "seconds": 5
+  },
+  {
+    "name": "Happy Happy Happy",
+    "webp": "stickers/sticker_009.webp",
+    "ogg": "stickers/sound_009.ogg",
+    "thumb": "thumbs/sticker_009.jpg",
+    "animated": true,
+    "seconds": 6
+  },
+  {
+    "name": "Clip 1",
+    "webp": "stickers/sticker_010.webp",
+    "ogg": "stickers/sound_010.ogg",
+    "thumb": "thumbs/sticker_010.jpg",
+    "animated": true,
+    "seconds": 4
+  },
+  {
+    "name": "Clip 2",
+    "webp": "stickers/sticker_011.webp",
+    "ogg": "stickers/sound_011.ogg",
+    "thumb": "thumbs/sticker_011.jpg",
+    "animated": true,
+    "seconds": 5
+  },
+  {
+    "name": "Clip 3",
+    "webp": "stickers/sticker_012.webp",
+    "ogg": "stickers/sound_012.ogg",
+    "thumb": "thumbs/sticker_012.jpg",
+    "animated": true,
+    "seconds": 5
+  },
+  {
+    "name": "Clip 4",
+    "webp": "stickers/sticker_013.webp",
+    "ogg": "stickers/sound_013.ogg",
+    "thumb": "thumbs/sticker_013.jpg",
+    "animated": true,
+    "seconds": 5
+  },
+  {
+    "name": "Clip 5",
+    "webp": "stickers/sticker_014.webp",
+    "ogg": "stickers/sound_014.ogg",
+    "thumb": "thumbs/sticker_014.jpg",
+    "animated": true,
+    "seconds": 5
+  },
+  {
+    "name": "Clip 6",
+    "webp": "stickers/sticker_015.webp",
+    "ogg": "stickers/sound_015.ogg",
+    "thumb": "thumbs/sticker_015.jpg",
+    "animated": true,
+    "seconds": 5
+  },
+  {
+    "name": "Clip 7",
+    "webp": "stickers/sticker_016.webp",
+    "ogg": "stickers/sound_016.ogg",
+    "thumb": "thumbs/sticker_016.jpg",
+    "animated": true,
+    "seconds": 5
+  },
+  {
+    "name": "Clip 8",
+    "webp": "stickers/sticker_017.webp",
+    "ogg": "stickers/sound_017.ogg",
+    "thumb": "thumbs/sticker_017.jpg",
+    "animated": true,
+    "seconds": 5
+  },
+  {
+    "name": "Clip 9",
+    "webp": "stickers/sticker_018.webp",
+    "ogg": "stickers/sound_018.ogg",
+    "thumb": "thumbs/sticker_018.jpg",
+    "animated": true,
+    "seconds": 4
+  },
+  {
+    "name": "Clip 10",
+    "webp": "stickers/sticker_019.webp",
+    "ogg": "stickers/sound_019.ogg",
+    "thumb": "thumbs/sticker_019.jpg",
+    "animated": true,
+    "seconds": 4
+  },
+  {
+    "name": "Clip 11",
+    "webp": "stickers/sticker_020.webp",
+    "ogg": "stickers/sound_020.ogg",
+    "thumb": "thumbs/sticker_020.jpg",
+    "animated": true,
+    "seconds": 3
+  },
+  {
+    "name": "Clip 12",
+    "webp": "stickers/sticker_021.webp",
+    "ogg": "stickers/sound_021.ogg",
+    "thumb": "thumbs/sticker_021.jpg",
+    "animated": true,
+    "seconds": 2
+  },
+  {
+    "name": "Clip 13",
+    "webp": "stickers/sticker_022.webp",
+    "ogg": "stickers/sound_022.ogg",
+    "thumb": "thumbs/sticker_022.jpg",
+    "animated": true,
+    "seconds": 4
+  },
+  {
+    "name": "Clip 14",
+    "webp": "stickers/sticker_023.webp",
+    "ogg": "stickers/sound_023.ogg",
+    "thumb": "thumbs/sticker_023.jpg",
+    "animated": true,
+    "seconds": 2
+  },
+  {
+    "name": "Clip 15",
+    "webp": "stickers/sticker_024.webp",
+    "ogg": "stickers/sound_024.ogg",
+    "thumb": "thumbs/sticker_024.jpg",
+    "animated": true,
+    "seconds": 3
+  },
+  {
+    "name": "Clip 16",
+    "webp": "stickers/sticker_025.webp",
+    "ogg": "stickers/sound_025.ogg",
+    "thumb": "thumbs/sticker_025.jpg",
+    "animated": true,
+    "seconds": 5
+  },
+  {
+    "name": "Clip 17",
+    "webp": "stickers/sticker_026.webp",
+    "ogg": "stickers/sound_026.ogg",
+    "thumb": "thumbs/sticker_026.jpg",
+    "animated": true,
+    "seconds": 3
+  },
+  {
+    "name": "Clip 18",
+    "webp": "stickers/sticker_027.webp",
+    "ogg": "stickers/sound_027.ogg",
+    "thumb": "thumbs/sticker_027.jpg",
+    "animated": true,
+    "seconds": 11
+  },
+  {
+    "name": "Clip 19",
+    "webp": "stickers/sticker_028.webp",
+    "ogg": "stickers/sound_028.ogg",
+    "thumb": "thumbs/sticker_028.jpg",
+    "animated": true,
+    "seconds": 2
+  },
+  {
+    "name": "Clip 20",
+    "webp": "stickers/sticker_029.webp",
+    "ogg": "stickers/sound_029.ogg",
+    "thumb": "thumbs/sticker_029.jpg",
+    "animated": true,
+    "seconds": 2
+  },
+  {
+    "name": "Clip 21",
+    "webp": "stickers/sticker_030.webp",
+    "ogg": "stickers/sound_030.ogg",
+    "thumb": "thumbs/sticker_030.jpg",
+    "animated": true,
+    "seconds": 3
+  },
+  {
+    "name": "Clip 22",
+    "webp": "stickers/sticker_031.webp",
+    "ogg": "stickers/sound_031.ogg",
+    "thumb": "thumbs/sticker_031.jpg",
+    "animated": true,
+    "seconds": 6
+  },
+  {
+    "name": "Clip 23",
+    "webp": "stickers/sticker_032.webp",
+    "ogg": "stickers/sound_032.ogg",
+    "thumb": "thumbs/sticker_032.jpg",
+    "animated": true,
+    "seconds": 1
+  },
+  {
+    "name": "Clip 24",
+    "webp": "stickers/sticker_033.webp",
+    "ogg": "stickers/sound_033.ogg",
+    "thumb": "thumbs/sticker_033.jpg",
+    "animated": true,
+    "seconds": 6
+  },
+  {
+    "name": "Clip 25",
+    "webp": "stickers/sticker_034.webp",
+    "ogg": "stickers/sound_034.ogg",
+    "thumb": "thumbs/sticker_034.jpg",
+    "animated": true,
+    "seconds": 2
+  },
+  {
+    "name": "Clip 26",
+    "webp": "stickers/sticker_035.webp",
+    "ogg": "stickers/sound_035.ogg",
+    "thumb": "thumbs/sticker_035.jpg",
+    "animated": true,
+    "seconds": 5
+  },
+  {
+    "name": "Clip 27",
+    "webp": "stickers/sticker_036.webp",
+    "ogg": "stickers/sound_036.ogg",
+    "thumb": "thumbs/sticker_036.jpg",
+    "animated": true,
+    "seconds": 3
+  },
+  {
+    "name": "Clip 28",
+    "webp": "stickers/sticker_037.webp",
+    "ogg": "stickers/sound_037.ogg",
+    "thumb": "thumbs/sticker_037.jpg",
+    "animated": true,
+    "seconds": 7
+  },
+  {
+    "name": "Clip 29",
+    "webp": "stickers/sticker_038.webp",
+    "ogg": "stickers/sound_038.ogg",
+    "thumb": "thumbs/sticker_038.jpg",
+    "animated": true,
+    "seconds": 6
+  },
+  {
+    "name": "Clip 30",
+    "webp": "stickers/sticker_039.webp",
+    "ogg": "stickers/sound_039.ogg",
+    "thumb": "thumbs/sticker_039.jpg",
+    "animated": true,
+    "seconds": 3
+  },
+  {
+    "name": "Clip 31",
+    "webp": "stickers/sticker_040.webp",
+    "ogg": "stickers/sound_040.ogg",
+    "thumb": "thumbs/sticker_040.jpg",
+    "animated": true,
+    "seconds": 5
+  }
+]
