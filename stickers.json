@@ -5,7 +5,10 @@
     "ogg": "stickers/sound_001.ogg",
     "thumb": "thumbs/sticker_001.jpg",
     "animated": true,
-    "seconds": 5
+    "seconds": 5,
+    "category": "Cats",
+    "popular": true,
+    "added": "2026-11-20"
   },
   {
     "name": "Cat with gun",
@@ -13,7 +16,10 @@
     "ogg": "stickers/sound_002.ogg",
     "thumb": "thumbs/sticker_002.jpg",
     "animated": true,
-    "seconds": 6
+    "seconds": 6,
+    "category": "Cats",
+    "popular": true,
+    "added": "2026-11-20"
   },
   {
     "name": "Gato explosion",
@@ -21,7 +27,10 @@
     "ogg": "stickers/sound_003.ogg",
     "thumb": "thumbs/sticker_003.jpg",
     "animated": true,
-    "seconds": 3
+    "seconds": 3,
+    "category": "Cats",
+    "popular": true,
+    "added": "2026-11-20"
   },
   {
     "name": "deded",
@@ -29,7 +38,10 @@
     "ogg": "stickers/sound_004.ogg",
     "thumb": "thumbs/sticker_004.jpg",
     "animated": true,
-    "seconds": 7
+    "seconds": 7,
+    "category": "Cats",
+    "popular": true,
+    "added": "2026-11-20"
   },
   {
     "name": "keyboard cat",
@@ -37,7 +49,10 @@
     "ogg": "stickers/sound_005.ogg",
     "thumb": "thumbs/sticker_005.jpg",
     "animated": true,
-    "seconds": 7
+    "seconds": 7,
+    "category": "Cats",
+    "popular": true,
+    "added": "2026-11-20"
   },
   {
     "name": "Riyush",
@@ -45,7 +60,10 @@
     "ogg": "stickers/sound_006.ogg",
     "thumb": "thumbs/sticker_006.jpg",
     "animated": true,
-    "seconds": 10
+    "seconds": 10,
+    "category": "Cats",
+    "popular": true,
+    "added": "2026-11-20"
   },
   {
     "name": "Xd",
@@ -53,7 +71,10 @@
     "ogg": "stickers/sound_007.ogg",
     "thumb": "thumbs/sticker_007.jpg",
     "animated": true,
-    "seconds": 5
+    "seconds": 5,
+    "category": "Cats",
+    "popular": true,
+    "added": "2026-11-20"
   },
   {
     "name": "Lamo",
@@ -61,7 +82,10 @@
     "ogg": "stickers/sound_008.ogg",
     "thumb": "thumbs/sticker_008.jpg",
     "animated": true,
-    "seconds": 5
+    "seconds": 5,
+    "category": "Funny",
+    "popular": false,
+    "added": "2026-11-20"
   },
   {
     "name": "Happy Happy Happy",
@@ -69,7 +93,10 @@
     "ogg": "stickers/sound_009.ogg",
     "thumb": "thumbs/sticker_009.jpg",
     "animated": true,
-    "seconds": 6
+    "seconds": 6,
+    "category": "Funny",
+    "popular": true,
+    "added": "2026-11-20"
   },
   {
     "name": "Clip 1",
@@ -77,7 +104,10 @@
     "ogg": "stickers/sound_010.ogg",
     "thumb": "thumbs/sticker_010.jpg",
     "animated": true,
-    "seconds": 4
+    "seconds": 4,
+    "category": "Clips",
+    "popular": false,
+    "added": "2026-11-20"
   },
   {
     "name": "Clip 2",
@@ -85,7 +115,10 @@
     "ogg": "stickers/sound_011.ogg",
     "thumb": "thumbs/sticker_011.jpg",
     "animated": true,
-    "seconds": 5
+    "seconds": 5,
+    "category": "Clips",
+    "popular": false,
+    "added": "2026-11-20"
   },
   {
     "name": "Clip 3",
@@ -93,7 +126,10 @@
     "ogg": "stickers/sound_012.ogg",
     "thumb": "thumbs/sticker_012.jpg",
     "animated": true,
-    "seconds": 5
+    "seconds": 5,
+    "category": "Clips",
+    "popular": false,
+    "added": "2026-11-20"
   },
   {
     "name": "Clip 4",
@@ -101,7 +137,10 @@
     "ogg": "stickers/sound_013.ogg",
     "thumb": "thumbs/sticker_013.jpg",
     "animated": true,
-    "seconds": 5
+    "seconds": 5,
+    "category": "Clips",
+    "popular": false,
+    "added": "2026-11-20"
   },
   {
     "name": "Clip 5",
@@ -109,7 +148,10 @@
     "ogg": "stickers/sound_014.ogg",
     "thumb": "thumbs/sticker_014.jpg",
     "animated": true,
-    "seconds": 5
+    "seconds": 5,
+    "category": "Clips",
+    "popular": false,
+    "added": "2026-11-20"
   },
   {
     "name": "Clip 6",
@@ -117,7 +159,10 @@
     "ogg": "stickers/sound_015.ogg",
     "thumb": "thumbs/sticker_015.jpg",
     "animated": true,
-    "seconds": 5
+    "seconds": 5,
+    "category": "Clips",
+    "popular": false,
+    "added": "2026-11-20"
   },
   {
     "name": "Clip 7",
@@ -125,7 +170,10 @@
     "ogg": "stickers/sound_016.ogg",
     "thumb": "thumbs/sticker_016.jpg",
     "animated": true,
-    "seconds": 5
+    "seconds": 5,
+    "category": "Clips",
+    "popular": false,
+    "added": "2026-11-20"
   },
   {
     "name": "Clip 8",
@@ -133,7 +181,10 @@
     "ogg": "stickers/sound_017.ogg",
     "thumb": "thumbs/sticker_017.jpg",
     "animated": true,
-    "seconds": 5
+    "seconds": 5,
+    "category": "Clips",
+    "popular": false,
+    "added": "2026-11-20"
   },
   {
     "name": "Clip 9",
@@ -141,7 +192,10 @@
     "ogg": "stickers/sound_018.ogg",
     "thumb": "thumbs/sticker_018.jpg",
     "animated": true,
-    "seconds": 4
+    "seconds": 4,
+    "category": "Clips",
+    "popular": false,
+    "added": "2026-11-20"
   },
   {
     "name": "Clip 10",
@@ -149,7 +203,10 @@
     "ogg": "stickers/sound_019.ogg",
     "thumb": "thumbs/sticker_019.jpg",
     "animated": true,
-    "seconds": 4
+    "seconds": 4,
+    "category": "Clips",
+    "popular": false,
+    "added": "2026-11-20"
   },
   {
     "name": "Clip 11",
@@ -157,7 +214,10 @@
     "ogg": "stickers/sound_020.ogg",
     "thumb": "thumbs/sticker_020.jpg",
     "animated": true,
-    "seconds": 3
+    "seconds": 3,
+    "category": "Clips",
+    "popular": false,
+    "added": "2026-11-20"
   },
   {
     "name": "Clip 12",
@@ -165,7 +225,10 @@
     "ogg": "stickers/sound_021.ogg",
     "thumb": "thumbs/sticker_021.jpg",
     "animated": true,
-    "seconds": 2
+    "seconds": 2,
+    "category": "Clips",
+    "popular": false,
+    "added": "2026-11-20"
   },
   {
     "name": "Clip 13",
@@ -173,7 +236,10 @@
     "ogg": "stickers/sound_022.ogg",
     "thumb": "thumbs/sticker_022.jpg",
     "animated": true,
-    "seconds": 4
+    "seconds": 4,
+    "category": "Clips",
+    "popular": false,
+    "added": "2026-11-20"
   },
   {
     "name": "Clip 14",
@@ -181,7 +247,10 @@
     "ogg": "stickers/sound_023.ogg",
     "thumb": "thumbs/sticker_023.jpg",
     "animated": true,
-    "seconds": 2
+    "seconds": 2,
+    "category": "Clips",
+    "popular": false,
+    "added": "2026-11-20"
   },
   {
     "name": "Clip 15",
@@ -189,7 +258,10 @@
     "ogg": "stickers/sound_024.ogg",
     "thumb": "thumbs/sticker_024.jpg",
     "animated": true,
-    "seconds": 3
+    "seconds": 3,
+    "category": "Clips",
+    "popular": false,
+    "added": "2026-11-20"
   },
   {
     "name": "Clip 16",
@@ -197,7 +269,10 @@
     "ogg": "stickers/sound_025.ogg",
     "thumb": "thumbs/sticker_025.jpg",
     "animated": true,
-    "seconds": 5
+    "seconds": 5,
+    "category": "Clips",
+    "popular": false,
+    "added": "2026-11-20"
   },
   {
     "name": "Clip 17",
@@ -205,7 +280,10 @@
     "ogg": "stickers/sound_026.ogg",
     "thumb": "thumbs/sticker_026.jpg",
     "animated": true,
-    "seconds": 3
+    "seconds": 3,
+    "category": "Clips",
+    "popular": false,
+    "added": "2026-11-20"
   },
   {
     "name": "Clip 18",
@@ -213,7 +291,10 @@
     "ogg": "stickers/sound_027.ogg",
     "thumb": "thumbs/sticker_027.jpg",
     "animated": true,
-    "seconds": 11
+    "seconds": 11,
+    "category": "Clips",
+    "popular": false,
+    "added": "2026-11-20"
   },
   {
     "name": "Clip 19",
@@ -221,7 +302,10 @@
     "ogg": "stickers/sound_028.ogg",
     "thumb": "thumbs/sticker_028.jpg",
     "animated": true,
-    "seconds": 2
+    "seconds": 2,
+    "category": "Clips",
+    "popular": false,
+    "added": "2026-11-20"
   },
   {
     "name": "Clip 20",
@@ -229,7 +313,10 @@
     "ogg": "stickers/sound_029.ogg",
     "thumb": "thumbs/sticker_029.jpg",
     "animated": true,
-    "seconds": 2
+    "seconds": 2,
+    "category": "Clips",
+    "popular": false,
+    "added": "2026-11-20"
   },
   {
     "name": "Clip 21",
@@ -237,7 +324,10 @@
     "ogg": "stickers/sound_030.ogg",
     "thumb": "thumbs/sticker_030.jpg",
     "animated": true,
-    "seconds": 3
+    "seconds": 3,
+    "category": "Clips",
+    "popular": false,
+    "added": "2026-11-20"
   },
   {
     "name": "Clip 22",
@@ -245,7 +335,10 @@
     "ogg": "stickers/sound_031.ogg",
     "thumb": "thumbs/sticker_031.jpg",
     "animated": true,
-    "seconds": 6
+    "seconds": 6,
+    "category": "Clips",
+    "popular": false,
+    "added": "2026-11-20"
   },
   {
     "name": "Clip 23",
@@ -253,7 +346,10 @@
     "ogg": "stickers/sound_032.ogg",
     "thumb": "thumbs/sticker_032.jpg",
     "animated": true,
-    "seconds": 1
+    "seconds": 1,
+    "category": "Clips",
+    "popular": false,
+    "added": "2026-11-20"
   },
   {
     "name": "Clip 24",
@@ -261,7 +357,10 @@
     "ogg": "stickers/sound_033.ogg",
     "thumb": "thumbs/sticker_033.jpg",
     "animated": true,
-    "seconds": 6
+    "seconds": 6,
+    "category": "Clips",
+    "popular": false,
+    "added": "2026-11-20"
   },
   {
     "name": "Clip 25",
@@ -269,7 +368,10 @@
     "ogg": "stickers/sound_034.ogg",
     "thumb": "thumbs/sticker_034.jpg",
     "animated": true,
-    "seconds": 2
+    "seconds": 2,
+    "category": "Clips",
+    "popular": false,
+    "added": "2026-11-20"
   },
   {
     "name": "Clip 26",
@@ -277,7 +379,10 @@
     "ogg": "stickers/sound_035.ogg",
     "thumb": "thumbs/sticker_035.jpg",
     "animated": true,
-    "seconds": 5
+    "seconds": 5,
+    "category": "Clips",
+    "popular": false,
+    "added": "2026-11-20"
   },
   {
     "name": "Clip 27",
@@ -285,7 +390,10 @@
     "ogg": "stickers/sound_036.ogg",
     "thumb": "thumbs/sticker_036.jpg",
     "animated": true,
-    "seconds": 3
+    "seconds": 3,
+    "category": "Clips",
+    "popular": false,
+    "added": "2026-11-20"
   },
   {
     "name": "Clip 28",
@@ -293,7 +401,10 @@
     "ogg": "stickers/sound_037.ogg",
     "thumb": "thumbs/sticker_037.jpg",
     "animated": true,
-    "seconds": 7
+    "seconds": 7,
+    "category": "Clips",
+    "popular": false,
+    "added": "2026-11-20"
   },
   {
     "name": "Clip 29",
@@ -301,7 +412,10 @@
     "ogg": "stickers/sound_038.ogg",
     "thumb": "thumbs/sticker_038.jpg",
     "animated": true,
-    "seconds": 6
+    "seconds": 6,
+    "category": "Clips",
+    "popular": false,
+    "added": "2026-11-20"
   },
   {
     "name": "Clip 30",
@@ -309,7 +423,10 @@
     "ogg": "stickers/sound_039.ogg",
     "thumb": "thumbs/sticker_039.jpg",
     "animated": true,
-    "seconds": 3
+    "seconds": 3,
+    "category": "Clips",
+    "popular": false,
+    "added": "2026-11-20"
   },
   {
     "name": "Clip 31",
@@ -317,6 +434,31 @@
     "ogg": "stickers/sound_040.ogg",
     "thumb": "thumbs/sticker_040.jpg",
     "animated": true,
-    "seconds": 5
+    "seconds": 5,
+    "category": "Clips",
+    "popular": false,
+    "added": "2026-11-20"
+  },
+  {
+    "name": "Angry Uncle Pointing",
+    "webp": "stickers/sticker_041.webp",
+    "ogg": "stickers/sound_041.ogg",
+    "thumb": "thumbs/sticker_041.jpg",
+    "animated": true,
+    "seconds": 1,
+    "category": "Funny",
+    "added": "2026-11-29",
+    "popular": false
+  },
+  {
+    "name": "Crying Schoolboy",
+    "webp": "stickers/sticker_042.webp",
+    "ogg": "stickers/sound_042.ogg",
+    "thumb": "thumbs/sticker_042.jpg",
+    "animated": true,
+    "seconds": 15,
+    "category": "Funny",
+    "added": "2026-11-29",
+    "popular": false
   }
 ]
