@@ -1593,5 +1593,16 @@
     "category": "Meme",
     "popular": false,
     "added": "2026-11-30"
+  },
+  {
+    "name": "Waqt Badal Diya Jazbaat Badal Diya",
+    "webp": "stickers/sticker_146.webp",
+    "ogg": "stickers/sound_146.ogg",
+    "thumb": "thumbs/sticker_146.jpg",
+    "animated": true,
+    "seconds": 9,
+    "category": "Meme",
+    "popular": false,
+    "added": "2026-11-30"
   }
 ]
