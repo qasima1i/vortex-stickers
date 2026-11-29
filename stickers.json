@@ -460,5 +460,16 @@
     "category": "Funny",
     "added": "2026-11-29",
     "popular": false
+  },
+  {
+    "name": "Shu lu lu lu",
+    "webp": "stickers/sticker_043.webp",
+    "ogg": "stickers/sound_043.ogg",
+    "thumb": "thumbs/sticker_043.jpg",
+    "animated": true,
+    "seconds": 5,
+    "category": "Funny",
+    "added": "2026-11-29",
+    "popular": false
   }
 ]
