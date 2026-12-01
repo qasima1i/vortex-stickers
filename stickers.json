@@ -1032,5 +1032,60 @@
   "category": "Meme",
   "popular": false,
   "added": "2026-12-01"
+ },
+ {
+  "name": "Mujhe Maaf Kar De",
+  "webp": "stickers/sticker_169.webp",
+  "ogg": "stickers/sound_169.ogg",
+  "thumb": "thumbs/sticker_169.jpg",
+  "animated": true,
+  "seconds": 8,
+  "category": "Funny",
+  "popular": false,
+  "added": "2026-12-01"
+ },
+ {
+  "name": "Baat Sirf Ek Baar Samjhai Jati Hai",
+  "webp": "stickers/sticker_170.webp",
+  "ogg": "stickers/sound_170.ogg",
+  "thumb": "thumbs/sticker_170.jpg",
+  "animated": true,
+  "seconds": 6,
+  "category": "Meme",
+  "popular": false,
+  "added": "2026-12-01"
+ },
+ {
+  "name": "Ek Number Ke Kaminey Ho",
+  "webp": "stickers/sticker_171.webp",
+  "ogg": "stickers/sound_171.ogg",
+  "thumb": "thumbs/sticker_171.jpg",
+  "animated": true,
+  "seconds": 5,
+  "category": "Meme",
+  "popular": false,
+  "added": "2026-12-01"
+ },
+ {
+  "name": "Maal Aa Gayi",
+  "webp": "stickers/sticker_172.webp",
+  "ogg": "stickers/sound_172.ogg",
+  "thumb": "thumbs/sticker_172.jpg",
+  "animated": true,
+  "seconds": 4,
+  "category": "Meme",
+  "popular": false,
+  "added": "2026-12-01"
+ },
+ {
+  "name": "Aag Mein Haath Daloge Jal Jaoge",
+  "webp": "stickers/sticker_173.webp",
+  "ogg": "stickers/sound_173.ogg",
+  "thumb": "thumbs/sticker_173.jpg",
+  "animated": true,
+  "seconds": 3,
+  "category": "Meme",
+  "popular": false,
+  "added": "2026-12-01"
  }
 ]
