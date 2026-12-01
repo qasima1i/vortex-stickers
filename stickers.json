@@ -1087,5 +1087,93 @@
   "category": "Meme",
   "popular": false,
   "added": "2026-12-01"
+ },
+ {
+  "name": "Asthana Phone Par Gussa",
+  "webp": "stickers/sticker_174.webp",
+  "ogg": "stickers/sound_174.ogg",
+  "thumb": "thumbs/sticker_174.jpg",
+  "animated": true,
+  "seconds": 4,
+  "category": "Meme",
+  "popular": false,
+  "added": "2026-12-01"
+ },
+ {
+  "name": "Main Paagal Hoon",
+  "webp": "stickers/sticker_175.webp",
+  "ogg": "stickers/sound_175.ogg",
+  "thumb": "thumbs/sticker_175.jpg",
+  "animated": true,
+  "seconds": 7,
+  "category": "Meme",
+  "popular": false,
+  "added": "2026-12-01"
+ },
+ {
+  "name": "Dekh Raha Hai",
+  "webp": "stickers/sticker_176.webp",
+  "ogg": "stickers/sound_176.ogg",
+  "thumb": "thumbs/sticker_176.jpg",
+  "animated": true,
+  "seconds": 2,
+  "category": "Meme",
+  "popular": false,
+  "added": "2026-12-01"
+ },
+ {
+  "name": "Ekdum Kadak Maal Hai",
+  "webp": "stickers/sticker_177.webp",
+  "ogg": "stickers/sound_177.ogg",
+  "thumb": "thumbs/sticker_177.jpg",
+  "animated": true,
+  "seconds": 2,
+  "category": "Meme",
+  "popular": false,
+  "added": "2026-12-01"
+ },
+ {
+  "name": "Haramzade",
+  "webp": "stickers/sticker_178.webp",
+  "ogg": "stickers/sound_178.ogg",
+  "thumb": "thumbs/sticker_178.jpg",
+  "animated": true,
+  "seconds": 2,
+  "category": "Meme",
+  "popular": false,
+  "added": "2026-12-01"
+ },
+ {
+  "name": "Main Kya Karega Re Baba",
+  "webp": "stickers/sticker_179.webp",
+  "ogg": "stickers/sound_179.ogg",
+  "thumb": "thumbs/sticker_179.jpg",
+  "animated": true,
+  "seconds": 3,
+  "category": "Meme",
+  "popular": false,
+  "added": "2026-12-01"
+ },
+ {
+  "name": "Cheer Ke Rakh Dunga",
+  "webp": "stickers/sticker_180.webp",
+  "ogg": "stickers/sound_180.ogg",
+  "thumb": "thumbs/sticker_180.jpg",
+  "animated": true,
+  "seconds": 2,
+  "category": "Meme",
+  "popular": false,
+  "added": "2026-12-01"
+ },
+ {
+  "name": "Jo Ukhaadna Hai Ukhaad Le",
+  "webp": "stickers/sticker_181.webp",
+  "ogg": "stickers/sound_181.ogg",
+  "thumb": "thumbs/sticker_181.jpg",
+  "animated": true,
+  "seconds": 1,
+  "category": "Meme",
+  "popular": false,
+  "added": "2026-12-01"
  }
 ]
