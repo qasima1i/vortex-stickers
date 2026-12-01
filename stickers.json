@@ -933,5 +933,104 @@
   "category": "Cats",
   "popular": false,
   "added": "2026-11-30"
+ },
+ {
+  "name": "Aaj Ke Liye Filhaal Itna Hi",
+  "webp": "stickers/sticker_160.webp",
+  "ogg": "stickers/sound_160.ogg",
+  "thumb": "thumbs/sticker_160.jpg",
+  "animated": true,
+  "seconds": 15,
+  "category": "Meme",
+  "popular": false,
+  "added": "2026-12-01"
+ },
+ {
+  "name": "Shakal Teri Bawasir Jaisi Hai",
+  "webp": "stickers/sticker_161.webp",
+  "ogg": "stickers/sound_161.ogg",
+  "thumb": "thumbs/sticker_161.jpg",
+  "animated": true,
+  "seconds": 3,
+  "category": "Meme",
+  "popular": false,
+  "added": "2026-12-01"
+ },
+ {
+  "name": "Bardasht Ki Ek Hadd Hai",
+  "webp": "stickers/sticker_162.webp",
+  "ogg": "stickers/sound_162.ogg",
+  "thumb": "thumbs/sticker_162.jpg",
+  "animated": true,
+  "seconds": 7,
+  "category": "Meme",
+  "popular": false,
+  "added": "2026-12-01"
+ },
+ {
+  "name": "Dil Garden Garden Ho Raha Hai",
+  "webp": "stickers/sticker_163.webp",
+  "ogg": "stickers/sound_163.ogg",
+  "thumb": "thumbs/sticker_163.jpg",
+  "animated": true,
+  "seconds": 5,
+  "category": "Meme",
+  "popular": false,
+  "added": "2026-12-01"
+ },
+ {
+  "name": "Technologia",
+  "webp": "stickers/sticker_164.webp",
+  "ogg": "stickers/sound_164.ogg",
+  "thumb": "thumbs/sticker_164.jpg",
+  "animated": true,
+  "seconds": 8,
+  "category": "Meme",
+  "popular": false,
+  "added": "2026-12-01"
+ },
+ {
+  "name": "Chalti Phirti Cocaine",
+  "webp": "stickers/sticker_165.webp",
+  "ogg": "stickers/sound_165.ogg",
+  "thumb": "thumbs/sticker_165.jpg",
+  "animated": true,
+  "seconds": 5,
+  "category": "Meme",
+  "popular": false,
+  "added": "2026-12-01"
+ },
+ {
+  "name": "Bhag Ja Yahan Se",
+  "webp": "stickers/sticker_166.webp",
+  "ogg": "stickers/sound_166.ogg",
+  "thumb": "thumbs/sticker_166.jpg",
+  "animated": true,
+  "seconds": 6,
+  "category": "Funny",
+  "popular": false,
+  "added": "2026-12-01"
+ },
+ {
+  "name": "Kya Baat Hai Sir",
+  "webp": "stickers/sticker_167.webp",
+  "ogg": "stickers/sound_167.ogg",
+  "thumb": "thumbs/sticker_167.jpg",
+  "animated": true,
+  "seconds": 5,
+  "category": "Meme",
+  "popular": false,
+  "added": "2026-12-01"
+ },
+ {
+  "name": "Koi Aap Se Pyaar Kyun Karega",
+  "webp": "stickers/sticker_168.webp",
+  "ogg": "stickers/sound_168.ogg",
+  "thumb": "thumbs/sticker_168.jpg",
+  "animated": true,
+  "seconds": 2,
+  "category": "Meme",
+  "popular": false,
+  "added": "2026-12-01"
  }
 ]
