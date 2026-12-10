@@ -1186,5 +1186,16 @@
     "category": "Clips",
     "added": "2026-12-09",
     "popular": false
+  },
+  {
+    "name": "Happy Birthday",
+    "webp": "stickers/sticker_183.webp",
+    "ogg": "stickers/sound_183.ogg",
+    "thumb": "thumbs/sticker_183.jpg",
+    "animated": true,
+    "seconds": 11,
+    "category": "Florks",
+    "added": "2026-12-10",
+    "popular": false
   }
 ]
