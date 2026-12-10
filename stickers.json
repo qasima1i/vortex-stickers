@@ -1241,5 +1241,16 @@
     "category": "Funny",
     "added": "2026-12-10",
     "popular": false
+  },
+  {
+    "name": "Araam naaal beh pola record",
+    "webp": "stickers/sticker_188.webp",
+    "ogg": "stickers/sound_188.ogg",
+    "thumb": "thumbs/sticker_188.jpg",
+    "animated": true,
+    "seconds": 8,
+    "category": "Meme",
+    "added": "2026-12-10",
+    "popular": false
   }
 ]
