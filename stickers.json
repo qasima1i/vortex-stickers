@@ -1219,5 +1219,16 @@
     "category": "Clips",
     "added": "2026-12-10",
     "popular": false
+  },
+  {
+    "name": "Chill kro",
+    "webp": "stickers/sticker_186.webp",
+    "ogg": "stickers/sound_186.ogg",
+    "thumb": "thumbs/sticker_186.jpg",
+    "animated": true,
+    "seconds": 11,
+    "category": "Clips",
+    "added": "2026-12-10",
+    "popular": false
   }
 ]
