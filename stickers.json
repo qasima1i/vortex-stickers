@@ -1197,5 +1197,16 @@
     "category": "Florks",
     "added": "2026-12-10",
     "popular": false
+  },
+  {
+    "name": "Apne bhi message delete krna seekh liya",
+    "webp": "stickers/sticker_184.webp",
+    "ogg": "stickers/sound_184.ogg",
+    "thumb": "thumbs/sticker_184.jpg",
+    "animated": true,
+    "seconds": 9,
+    "category": "Funny",
+    "added": "2026-12-10",
+    "popular": false
   }
 ]
