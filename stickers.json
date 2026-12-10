@@ -1208,5 +1208,16 @@
     "category": "Funny",
     "added": "2026-12-10",
     "popular": false
+  },
+  {
+    "name": "Uth jaa re",
+    "webp": "stickers/sticker_185.webp",
+    "ogg": "stickers/sound_185.ogg",
+    "thumb": "thumbs/sticker_185.jpg",
+    "animated": true,
+    "seconds": 13,
+    "category": "Clips",
+    "added": "2026-12-10",
+    "popular": false
   }
 ]
