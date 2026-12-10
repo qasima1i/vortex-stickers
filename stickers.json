@@ -1230,5 +1230,16 @@
     "category": "Clips",
     "added": "2026-12-10",
     "popular": false
+  },
+  {
+    "name": "Hame jeene do sparrow",
+    "webp": "stickers/sticker_187.webp",
+    "ogg": "stickers/sound_187.ogg",
+    "thumb": "thumbs/sticker_187.jpg",
+    "animated": true,
+    "seconds": 9,
+    "category": "Funny",
+    "added": "2026-12-10",
+    "popular": false
   }
 ]
